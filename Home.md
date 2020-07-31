@@ -2,10 +2,18 @@ Welcome to the hub of online activity for Sean Brennan.
 
 ***
 
-# Things I enjoy
+# Being a professor
+### Class repositories
+
+# Being a researcher
+### Link to the group's "master" wiki (Private to group members only)
+
+# Things I enjoy 
 ### Elegant design
 Places:
-[KillingMattWoods](https://www.killingmattwoods.com/)
+* Interiors by [KillingMattWoods](https://www.killingmattwoods.com/)
 
 Objects:
-[UGMONK](https://ugmonk.com/)
+* Clothing and desk items by [UGMONK](https://ugmonk.com/)
+
+Travel:
